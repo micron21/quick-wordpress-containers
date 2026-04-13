@@ -1,0 +1,6 @@
+.git
+.ssh
+certbot/conf/live
+certbot/conf/archive
+certbot/conf/accounts
+
